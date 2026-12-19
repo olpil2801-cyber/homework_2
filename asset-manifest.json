@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/homework_2/static/css/main.11e80f50.css",
-    "main.js": "/homework_2/static/js/main.1aeb1bcb.js",
+    "main.css": "/homework_2/static/css/main.1f3a4692.css",
+    "main.js": "/homework_2/static/js/main.f1e353e3.js",
     "static/js/361.779d00be.chunk.js": "/homework_2/static/js/361.779d00be.chunk.js",
     "static/media/avatar.png": "/homework_2/static/media/avatar.d947cb9d0d13765666b6.png",
     "static/media/404.svg": "/homework_2/static/media/404.9ec31c0ba8d95b0480272e46af98c955.svg",
@@ -9,12 +9,12 @@
     "static/media/editIcon.svg": "/homework_2/static/media/editIcon.0a0cefd2190b593b4f76bb1a5afe0c1f.svg",
     "index.html": "/homework_2/index.html",
     "static/media/burger.svg": "/homework_2/static/media/burger.700e416f7bfe3697f96b36c778d25355.svg",
-    "main.11e80f50.css.map": "/homework_2/static/css/main.11e80f50.css.map",
-    "main.1aeb1bcb.js.map": "/homework_2/static/js/main.1aeb1bcb.js.map",
+    "main.1f3a4692.css.map": "/homework_2/static/css/main.1f3a4692.css.map",
+    "main.f1e353e3.js.map": "/homework_2/static/js/main.f1e353e3.js.map",
     "361.779d00be.chunk.js.map": "/homework_2/static/js/361.779d00be.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.11e80f50.css",
-    "static/js/main.1aeb1bcb.js"
+    "static/css/main.1f3a4692.css",
+    "static/js/main.f1e353e3.js"
   ]
 }
